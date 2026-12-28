@@ -123,13 +123,13 @@ input[type=email]{flex:1 1 220px;min-width:0;background:rgba(227,241,239,.05);bo
     </div>
     <div class="next">
       <h2>Chapter two is on the way</h2>
-      <p>Leave your email and we’ll send it to you when it’s ready.</p>
-      <form name="stay" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="mail">
+      <p>Come back soon.</p>
+      <form style="display:none" name="stay" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="mail">
         <input type="hidden" name="form-name" value="stay">
         <p hidden><input name="bot-field"></p>
         <div class="row"><input type="email" name="email" required placeholder="Your email" aria-label="Email address"><button class="btn" type="submit">Send it to me</button></div>
       </form>
-      <p class="fine" id="msg" role="status">We use your email only to tell you about new stories. Unsubscribe any time.</p>
+      <p style="display:none" class="fine" id="msg" role="status">We use your email only to tell you about new stories. Unsubscribe any time.</p>
     </div>
   </article>
 </main>
